@@ -255,3 +255,4 @@ async def handle_password(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"❌ {result}\n\nВведи логин заново:"
         )
         return GITHUB_LOGIN
+
