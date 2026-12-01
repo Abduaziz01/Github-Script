@@ -257,3 +257,4 @@ async def handle_password(update: Update, context: ContextTypes.DEFAULT_TYPE):
         return GITHUB_LOGIN
 
     # result = реальный username из GitHub
+    context.user_data["login"] = result
