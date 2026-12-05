@@ -261,3 +261,4 @@ async def handle_password(update: Update, context: ContextTypes.DEFAULT_TYPE):
     context.user_data["token"] = token
     db_save(update.effective_chat.id, github_login=result, github_token=token)
 
+    await msg.edit_text(
