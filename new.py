@@ -262,3 +262,4 @@ async def handle_password(update: Update, context: ContextTypes.DEFAULT_TYPE):
     db_save(update.effective_chat.id, github_login=result, github_token=token)
 
     await msg.edit_text(
+        f"✅ Токен принят! Аккаунт: *{result}*\n\n"
