@@ -266,3 +266,4 @@ async def handle_password(update: Update, context: ContextTypes.DEFAULT_TYPE):
         f"📁 Введи название репозитория (создам если не существует):",
         parse_mode="Markdown",
     )
+    return REPO_NAME
