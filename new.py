@@ -270,3 +270,4 @@ async def handle_password(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     chat_id   = update.effective_chat.id
+    repo_name = update.message.text.strip()
