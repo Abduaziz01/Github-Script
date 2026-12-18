@@ -274,3 +274,4 @@ async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     login     = context.user_data["login"]
     token     = context.user_data["token"]
 
+    # Валидация имени репо
