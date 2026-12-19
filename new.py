@@ -275,3 +275,4 @@ async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     token     = context.user_data["token"]
 
     # Валидация имени репо
+    if not repo_name.replace("-", "").replace("_", "").replace(".", "").isalnum():
