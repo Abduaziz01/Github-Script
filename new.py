@@ -278,3 +278,4 @@ async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if not repo_name.replace("-", "").replace("_", "").replace(".", "").isalnum():
         await update.message.reply_text(
             "❌ Недопустимое имя репозитория. Используй буквы, цифры, `-`, `_`\n"
+            "Попробуй снова:",
