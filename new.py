@@ -280,3 +280,4 @@ async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "❌ Недопустимое имя репозитория. Используй буквы, цифры, `-`, `_`\n"
             "Попробуй снова:",
             parse_mode="Markdown",
+        )
