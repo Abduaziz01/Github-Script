@@ -281,3 +281,4 @@ async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "Попробуй снова:",
             parse_mode="Markdown",
         )
+        return REPO_NAME
