@@ -285,3 +285,4 @@ async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     msg = await update.message.reply_text("⏳ Проверяю репозиторий...")
 
+    if not repo_exists(token, login, repo_name):
