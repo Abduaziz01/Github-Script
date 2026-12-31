@@ -287,3 +287,4 @@ async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     if not repo_exists(token, login, repo_name):
         await msg.edit_text(f"📦 Создаю репозиторий `{repo_name}`...", parse_mode="Markdown")
+        if create_repo(token, repo_name):
