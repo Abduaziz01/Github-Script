@@ -289,3 +289,4 @@ async def handle_repo(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await msg.edit_text(f"📦 Создаю репозиторий `{repo_name}`...", parse_mode="Markdown")
         if create_repo(token, repo_name):
             await asyncio.sleep(2)  # ждём инициализации GitHub
+            await msg.edit_text(f"✅ Репозиторий `{repo_name}` создан!", parse_mode="Markdown")
